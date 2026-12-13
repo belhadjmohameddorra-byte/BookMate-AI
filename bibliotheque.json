@@ -1,0 +1,37 @@
+[
+    {
+        "titre": "Hobbit",
+        "auteur": "J.R.R. Tolkien",
+        "genre": "Fantasy.",
+        "statut": "Terminé",
+        "note": 9.0
+    },
+    {
+        "titre": "Harry Potter",
+        "auteur": "J.K. Rowling",
+        "genre": "Fantasy",
+        "statut": "Terminé",
+        "note": 10.0
+    },
+    {
+        "titre": "Le Seigneur des Anneaux",
+        "auteur": "J.R.R. Tolkien",
+        "genre": "Fantasy",
+        "statut": "En cours",
+        "note": null
+    },
+    {
+        "titre": "Orgueil et Préjugés",
+        "auteur": "Jane Austen.",
+        "genre": "Romance",
+        "statut": "À lire",
+        "note": null
+    },
+    {
+        "titre": "Dracula",
+        "auteur": "Bram Stoker.",
+        "genre": "Horreur",
+        "statut": "Terminé",
+        "note": 8.0
+    }
+]

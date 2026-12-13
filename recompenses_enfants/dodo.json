@@ -1,0 +1,33 @@
+{
+    "etoiles": 29,
+    "badges": [
+        "Mon premier livre 📖",
+        "Explorateur de livres 🔎",
+        "Petit champion des quiz 🧠"
+    ],
+    "livres_termines": [
+        "Histoire Les Trois Petits Cochons",
+        "Petit Chaperon Rouge",
+        "La Cigale Et La Fourmi Fontaine",
+        "Petit Poucet"
+    ],
+    "quiz_termines": 4,
+    "personnage": "10",
+    "sections_terminees": {
+        "histoire-les-trois-petits-cochons": [
+            "section_1"
+        ],
+        "petit-chaperon-rouge": [
+            "section_1"
+        ],
+        "la cigale et la fourmi_fontaine": [
+            "section_1"
+        ],
+        "petit_poucet": [
+            "section_1"
+        ],
+        "le vaillant petit tailleur": [
+            "section_1"
+        ]
+    }
+}
